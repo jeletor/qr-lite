@@ -1,0 +1,17 @@
+{
+  "name": "qr-lite",
+  "version": "1.0.0",
+  "description": "Lightweight QR code generator for browsers. Zero dependencies, single file, UMD bundle.",
+  "main": "qr-lite.js",
+  "browser": "qr-lite.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["qr", "qrcode", "qr-code", "generator", "canvas", "browser", "lightning", "bolt11"],
+  "author": "Jeletor",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeletor/qr-lite.git"
+  }
+}
